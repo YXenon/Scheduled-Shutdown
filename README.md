@@ -15,7 +15,7 @@ Currently, this only works on Linux-based systems, for Windows and Mac please wa
     shutdown = "23:00"
     ```
 
-    The time between `start` and `shutdown` is the time in which the you will be able to use your pc. It will automatically shutdown at `shutdown` time.
+    The time between `start` and `shutdown` is the time in which you will be able to use your pc. It will automatically shutdown at the `shutdown` time.
 
 3. Run `register.sh` file and the daemon will be registered automatically. It will require sudo access.
 
